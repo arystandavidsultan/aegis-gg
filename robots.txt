@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arystandavidsultan.github.io/aegis-gg/sitemap.xml
